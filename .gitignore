@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Dependencies
+node_modules/
+
+# Claude Code internal files
+.claude/
+
+# IDE settings
+.vscode/
+
+# Project subfolder
+claudepoc/
+
+# Logs and data files
+data/debug.log
+*.log
+
+# PyInstaller
+*.spec.bak
